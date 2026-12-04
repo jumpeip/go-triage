@@ -7,7 +7,7 @@
 //   arg2  "actor-only" to restrict the JSON/CSV reports to likely actor code
 //
 // Example:
-//   analyzeHeadless D:\proj Triage -import sample.exe -postScript GoTriageHeadless.java D:\out apply
+//   analyzeHeadless <projectDir> Triage -import sample.exe -postScript GoTriageHeadless.java <outputDir> apply
 //
 //@category Go
 //@menupath

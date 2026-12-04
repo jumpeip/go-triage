@@ -1,7 +1,7 @@
 /* ###
  * Builds the GoTriage Ghidra extension.
  *
- *   gradle -PGHIDRA_INSTALL_DIR=D:\ghidra_12.2_PUBLIC
+ *   gradle -PGHIDRA_INSTALL_DIR=<path to ghidra_12.2_PUBLIC>
  *
  * or set the GHIDRA_INSTALL_DIR environment variable. The installable zip is written to dist\.
  */
