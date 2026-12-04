@@ -60,7 +60,7 @@ Menus: *Window → Go Triage*, *Analysis → Go Triage → Analyze Go Binary / A
 ## Install
 
 1. Build: `build.bat`, or
-   `gradle -PGHIDRA_INSTALL_DIR=D:\ghidra_12.2_PUBLIC buildExtension`.
+   `gradle -PGHIDRA_INSTALL_DIR=<path to ghidra_12.2_PUBLIC> buildExtension`.
    This produces `dist\ghidra_12.2_PUBLIC_<date>_GoTriage.zip` and `dist\go-triage-cli.jar`.
 2. In Ghidra: *File → Install Extensions → +* and pick the zip, then restart Ghidra.
    (Or unzip it into `%APPDATA%\ghidra\ghidra_12.2_PUBLIC\Extensions\`.)
